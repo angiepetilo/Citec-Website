@@ -1,0 +1,650 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="citec-violet" data-font-pairing="tech-geometric">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="description" content="Read-only official information portal for the College of Information Technology, Entertainment and Computing (CITEC) at Father Saturnino Urios University, Butuan City.">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0d0b14" media="(prefers-color-scheme: dark)">
+  <title>FSUU CITEC — College of Information Technology, Entertainment and Computing</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Top Navigation Bar (Liquid Glass chrome, adapts with Bottom Tab Bar on compact mobile) -->
+  <header class="site-header hig-glass hig-safe-header" role="banner">
+    <div class="container header-inner">
+      <a class="brand-link" href="#overview">
+        <span class="brand-emblem" aria-hidden="true">
+          <svg viewBox="0 0 64 64" width="40" height="40" focusable="false" aria-hidden="true">
+            <circle cx="32" cy="32" r="30" fill="#1e1b4b" stroke="#eab308" stroke-width="2.5" />
+            <circle cx="32" cy="32" r="22" fill="#f8fafc" />
+            <!-- Hexagons representing Computing, Entertainment/Gaming, and Networking -->
+            <polygon points="32,14 39,18 39,26 32,30 25,26 25,18" fill="#312e81" />
+            <polygon points="22,29 29,33 29,41 22,45 15,41 15,33" fill="#4c1d95" />
+            <polygon points="42,29 49,33 49,41 42,45 35,41 35,33" fill="#312e81" />
+            <circle cx="32" cy="32" r="5" fill="#eab308" stroke="#1e1b4b" stroke-width="1.5" />
+            <rect x="20" y="51" width="24" height="7" rx="3.5" fill="#eab308" />
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-title">FSUU CITEC</span>
+          <span class="brand-subtitle">Father Saturnino Urios University</span>
+        </span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a class="nav-link" href="#overview" aria-current="page">Overview</a>
+        <a class="nav-link" href="#programs">Programs</a>
+        <a class="nav-link" href="#updates">Updates</a>
+        <a class="nav-link" href="#about">About</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="btn btn-tinted header-fb-link" href="https://www.facebook.com/fsuucspofficial" target="_blank" rel="noopener noreferrer">
+          <span>Facebook Page</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+            <path d="M7 17L17 7"></path>
+            <path d="M7 7h10v10"></path>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="site-main" tabindex="-1">
+    <!-- Hero / Overview Section -->
+    <section id="overview" class="hero-section" aria-labelledby="hero-heading">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="type-eyebrow">Father Saturnino Urios University &bull; Est. 1994</p>
+          <h1 id="hero-heading" class="type-hero">
+            College of Information Technology, Entertainment &amp; Computing
+          </h1>
+          <p class="type-lead hero-lead">
+            Welcome, Urians! The official read-only information hub for CITEC (formerly Computer Studies Program) in Butuan City—advancing software engineering, data science, digital animation, game development, and information science.
+          </p>
+
+          <div class="hero-badges" aria-label="Current academic term and motto">
+            <span class="info-badge info-badge-accent">
+              <span class="type-mono">A.Y. 2026&ndash;2027</span>
+              <span>2nd Semester</span>
+            </span>
+            <span class="info-badge info-badge-gold">
+              <span>Motto:</span>
+              <strong>Luceat Lux Vestra!</strong>
+            </span>
+          </div>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#programs">Explore Degree Programs</a>
+            <a class="btn btn-bordered" href="#about">View Campus Contact</a>
+          </div>
+        </div>
+
+        <aside class="hero-visual-card" aria-label="CITEC official college crest and summary">
+          <div class="crest-showcase">
+            <svg class="citec-seal-svg" viewBox="0 0 240 240" width="220" height="220" role="img" aria-label="Official seal of the College of Information Technology, Entertainment and Computing established 1994">
+              <defs>
+                <linearGradient id="sealRing" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#1e1b4b" />
+                  <stop offset="50%" stop-color="#3b0764" />
+                  <stop offset="100%" stop-color="#1e1b4b" />
+                </linearGradient>
+                <linearGradient id="goldBand" x1="0%" y1="0%" x2="100%" y2="0%">
+                  <stop offset="0%" stop-color="#ca8a04" />
+                  <stop offset="50%" stop-color="#facc15" />
+                  <stop offset="100%" stop-color="#ca8a04" />
+                </linearGradient>
+                <path id="sealTextPath" d="M 120,120 m -92,0 a 92,92 0 1,1 184,0 a 92,92 0 1,1 -184,0" />
+              </defs>
+
+              <!-- Outer navy-violet ring -->
+              <circle cx="120" cy="120" r="112" fill="url(#sealRing)" stroke="#eab308" stroke-width="3" />
+              <circle cx="120" cy="120" r="80" fill="#ffffff" stroke="#c4b5fd" stroke-width="2" />
+
+              <!-- Subtle circuit lines inside white field -->
+              <g stroke="#cbd5e1" stroke-width="1.5" fill="none">
+                <path d="M55 100 H80 L92 112" />
+                <path d="M185 100 H160 L148 112" />
+                <path d="M120 46 V68" />
+                <path d="M72 162 L92 142" />
+                <path d="M168 162 L148 142" />
+              </g>
+
+              <!-- Top Hexagon: Game Controller (Entertainment) -->
+              <polygon points="120,52 144,66 144,94 120,108 96,94 96,66" fill="#1e1b4b" stroke="#6d28d9" stroke-width="2" />
+              <rect x="108" y="75" width="24" height="12" rx="6" fill="#f8fafc" />
+              <circle cx="114" cy="81" r="2" fill="#1e1b4b" />
+              <circle cx="126" cy="79" r="1.7" fill="#6d28d9" />
+              <circle cx="129" cy="83" r="1.7" fill="#eab308" />
+
+              <!-- Bottom-Left Hexagon: Microchip / CPU (Computing) -->
+              <polygon points="88,108 112,122 112,150 88,164 64,150 64,122" fill="#312e81" stroke="#6d28d9" stroke-width="2" />
+              <rect x="78" y="126" width="20" height="20" rx="3" fill="none" stroke="#f8fafc" stroke-width="2" />
+              <rect x="83" y="131" width="10" height="10" rx="1.5" fill="#eab308" />
+              <path d="M84 122 V126 M92 122 V126 M84 146 V150 M92 146 V150 M74 132 H78 M74 140 H78 M98 132 H102 M98 140 H102" stroke="#f8fafc" stroke-width="1.8" />
+
+              <!-- Bottom-Right Hexagon: Network / Information Nodes -->
+              <polygon points="152,108 176,122 176,150 152,164 128,150 128,122" fill="#312e81" stroke="#6d28d9" stroke-width="2" />
+              <circle cx="152" cy="128" r="4" fill="#f8fafc" />
+              <circle cx="141" cy="144" r="3.5" fill="#eab308" />
+              <circle cx="163" cy="144" r="3.5" fill="#eab308" />
+              <path d="M152 132 L143 141 M152 132 L161 141 M144 144 H160" stroke="#f8fafc" stroke-width="1.8" />
+
+              <!-- Center FSUU Crest Medallion -->
+              <circle cx="120" cy="116" r="16" fill="#ffffff" stroke="#eab308" stroke-width="2.5" />
+              <path d="M111 108 H129 V119 C129 124 120 128 120 128 C120 128 111 124 111 119 Z" fill="#15803d" />
+              <path d="M120 108 H129 V119 C129 124 120 128 120 128 Z" fill="#1e3a8a" />
+              <circle cx="120" cy="115" r="3.5" fill="#facc15" />
+
+              <!-- Circular Text -->
+              <text fill="#ffffff" font-size="11.5" font-weight="700" letter-spacing="1.4" font-family="Inter, system-ui, sans-serif">
+                <textPath href="#sealTextPath" startOffset="9%">
+                  CITEC &bull; FATHER SATURNINO URIOS UNIVERSITY
+                </textPath>
+              </text>
+
+              <!-- 1994 Gold Banner -->
+              <rect x="78" y="200" width="84" height="24" rx="12" fill="url(#goldBand)" stroke="#1e1b4b" stroke-width="2" />
+              <text x="120" y="216" text-anchor="middle" font-size="13" font-weight="700" fill="#1e1b4b" font-family="Space Grotesk, sans-serif">EST. 1994</text>
+            </svg>
+          </div>
+          <div class="crest-meta">
+            <p class="type-subheader crest-title">Welcome, Urians!</p>
+            <p class="type-caption crest-subtitle">Formerly Computer Studies Program (CSP) &bull; #CITEC #URIANS #TrailblazingFirefox</p>
+            <dl class="quick-stats" aria-label="CITEC highlights">
+              <div class="stat-item">
+                <dt class="type-caption">Founded</dt>
+                <dd class="type-numeral">1994</dd>
+              </div>
+              <div class="stat-item">
+                <dt class="type-caption">Programs</dt>
+                <dd class="type-numeral">6</dd>
+              </div>
+              <div class="stat-item">
+                <dt class="type-caption">Followers</dt>
+                <dd class="type-numeral">1.3K+</dd>
+              </div>
+              <div class="stat-item">
+                <dt class="type-caption">Student Orgs</dt>
+                <dd class="type-numeral">2</dd>
+              </div>
+            </dl>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Academic Programs Section -->
+    <section id="programs" class="content-section surface-tinted" aria-labelledby="programs-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="type-eyebrow">Academic Offerings &bull; A.Y. 2026&ndash;2027</p>
+            <h2 id="programs-heading" class="type-h1">Undergraduate Degree Programs</h2>
+            <p class="type-lead">
+              Six 4-year degree programs equipping Urians with computing foundations, data science, creative media, game engineering, and licensed information science credentials.
+            </p>
+          </div>
+        </div>
+
+        <!-- M3 Expressive Filter Chips -->
+        <div class="filter-bar" role="group" aria-label="Filter programs by discipline">
+          <button type="button" class="filter-chip" data-program-filter="all" aria-pressed="true">
+            All Programs (6)
+          </button>
+          <button type="button" class="filter-chip" data-program-filter="computing" aria-pressed="false">
+            Computing &amp; Data (3)
+          </button>
+          <button type="button" class="filter-chip" data-program-filter="entertainment" aria-pressed="false">
+            Entertainment &amp; Media (2)
+          </button>
+          <button type="button" class="filter-chip" data-program-filter="information" aria-pressed="false">
+            Information Science (1)
+          </button>
+        </div>
+
+        <p id="program-filter-status" class="sr-only" aria-live="polite">Showing all 6 undergraduate programs.</p>
+
+        <div class="program-grid" id="program-grid">
+          <!-- 1. BSIT -->
+          <article class="program-card" data-category="computing">
+            <div class="card-top">
+              <span class="degree-code type-mono">BSIT</span>
+              <span class="duration-tag type-caption">4-Year Degree</span>
+            </div>
+            <h3 class="type-subheader">Bachelor of Science in Information Technology</h3>
+            <p class="type-body card-summary">
+              Prepares future IT professionals in enterprise systems, network infrastructure, web and mobile solutions, and organizational technology management.
+            </p>
+            <ul class="career-chips" aria-label="Sample career paths">
+              <li>Systems Administrator</li>
+              <li>Full-Stack Developer</li>
+              <li>IT Infrastructure Specialist</li>
+            </ul>
+            <div class="card-footer">
+              <button type="button" class="btn btn-tinted btn-full" data-open-program="bsit">
+                View BSIT Details
+              </button>
+            </div>
+          </article>
+
+          <!-- 2. BSCS -->
+          <article class="program-card" data-category="computing">
+            <div class="card-top">
+              <span class="degree-code type-mono">BSCS</span>
+              <span class="duration-tag type-caption">4-Year Degree</span>
+            </div>
+            <h3 class="type-subheader">Bachelor of Science in Computer Science</h3>
+            <p class="type-body card-summary">
+              Specializes in advanced software design, coding theory, algorithms, and computer services to build next-generation AI and complex software systems.
+            </p>
+            <ul class="career-chips" aria-label="Sample career paths">
+              <li>Software Engineer</li>
+              <li>AI / ML Specialist</li>
+              <li>Information Security Analyst</li>
+            </ul>
+            <div class="card-footer">
+              <button type="button" class="btn btn-tinted btn-full" data-open-program="bscs">
+                View BSCS Details
+              </button>
+            </div>
+          </article>
+
+          <!-- 3. BSCS - DA -->
+          <article class="program-card" data-category="computing">
+            <div class="card-top">
+              <span class="degree-code type-mono">BSCS-DA</span>
+              <span class="duration-tag type-caption">4-Year Degree</span>
+            </div>
+            <h3 class="type-subheader">BS in Computer Science — Data Science &amp; Analytics</h3>
+            <p class="type-body card-summary">
+              Blends core software development and computing foundations with advanced training in statistical modeling, data mining, and machine learning.
+            </p>
+            <ul class="career-chips" aria-label="Sample career paths">
+              <li>Data Scientist / Engineer</li>
+              <li>AI / ML Specialist</li>
+              <li>Software Engineer</li>
+            </ul>
+            <div class="card-footer">
+              <button type="button" class="btn btn-tinted btn-full" data-open-program="bscs-da">
+                View BSCS-DA Details
+              </button>
+            </div>
+          </article>
+
+          <!-- 4. BSEMC - Digital Animation -->
+          <article class="program-card" data-category="entertainment">
+            <div class="card-top">
+              <span class="degree-code type-mono">BSEMC-DA</span>
+              <span class="duration-tag type-caption">4-Year Degree</span>
+            </div>
+            <h3 class="type-subheader">BS in Entertainment &amp; Multimedia Computing — Digital Animation</h3>
+            <p class="type-body card-summary">
+              Design compelling characters, build virtual worlds, and animate tomorrow's media with creative skills built for global studios and remote production.
+            </p>
+            <ul class="career-chips" aria-label="Sample career paths">
+              <li>3D Character Modeler / Rigger</li>
+              <li>2D &amp; 3D Media Animator</li>
+              <li>VFX &amp; Motion Designer</li>
+            </ul>
+            <div class="card-footer">
+              <button type="button" class="btn btn-tinted btn-full" data-open-program="bsemc-da">
+                View Digital Animation Details
+              </button>
+            </div>
+          </article>
+
+          <!-- 5. BSEMC - Game Development -->
+          <article class="program-card" data-category="entertainment">
+            <div class="card-top">
+              <span class="degree-code type-mono">BSEMC-GD</span>
+              <span class="duration-tag type-caption">4-Year Degree</span>
+            </div>
+            <h3 class="type-subheader">BS in Entertainment &amp; Multimedia Computing — Game Development</h3>
+            <p class="type-body card-summary">
+              Code game engines, architect interactive mechanics, and build immersive virtual worlds for the global gaming and interactive entertainment industry.
+            </p>
+            <ul class="career-chips" aria-label="Sample career paths">
+              <li>Core Gameplay Programmer</li>
+              <li>Systems &amp; Level Designer</li>
+              <li>Game Engine Technical Artist</li>
+            </ul>
+            <div class="card-footer">
+              <button type="button" class="btn btn-tinted btn-full" data-open-program="bsemc-gd">
+                View Game Dev Details
+              </button>
+            </div>
+          </article>
+
+          <!-- 6. BLIS -->
+          <article class="program-card" data-category="information">
+            <div class="card-top">
+              <span class="degree-code type-mono">BLIS</span>
+              <span class="duration-tag type-caption">4-Year Degree</span>
+            </div>
+            <h3 class="type-subheader">Bachelor of Library and Information Science</h3>
+            <p class="type-body card-summary">
+              Bridges traditional media and modern databases—organizing tomorrow's data with board-licensed credentials and high post-graduation employability.
+            </p>
+            <ul class="career-chips" aria-label="Sample career paths">
+              <li>Licensed Professional Librarian</li>
+              <li>Corporate Records Manager</li>
+              <li>Digital Media Specialist</li>
+            </ul>
+            <div class="card-footer">
+              <button type="button" class="btn btn-tinted btn-full" data-open-program="blis">
+                View BLIS Details
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Latest Updates & Campus Highlights Section -->
+    <section id="updates" class="content-section" aria-labelledby="updates-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="type-eyebrow">Official Feed Archive &bull; 2026</p>
+            <h2 id="updates-heading" class="type-h1">Recent Announcements &amp; Highlights</h2>
+            <p class="type-lead">
+              A read-only digest of recent public updates, enrollment advisories, student achievements, and campus events from the official FSUU CITEC page.
+            </p>
+          </div>
+        </div>
+
+        <div class="filter-bar" role="group" aria-label="Filter updates by category">
+          <button type="button" class="filter-chip" data-update-filter="all" aria-pressed="true">
+            All Updates (8)
+          </button>
+          <button type="button" class="filter-chip" data-update-filter="admissions" aria-pressed="false">
+            Admissions
+          </button>
+          <button type="button" class="filter-chip" data-update-filter="achievements" aria-pressed="false">
+            Achievements
+          </button>
+          <button type="button" class="filter-chip" data-update-filter="campus" aria-pressed="false">
+            Campus &amp; Community
+          </button>
+        </div>
+
+        <p id="update-filter-status" class="sr-only" aria-live="polite">Showing all 8 recent updates.</p>
+
+        <div class="updates-grid" id="updates-grid">
+          <article class="update-card" data-update-category="campus">
+            <div class="update-meta">
+              <span class="update-badge badge-campus">Campus &amp; Community</span>
+              <time class="type-mono update-date" datetime="2026-12-12">Dec 12, 2026</time>
+            </div>
+            <h3 class="type-subheader">Creativity and the Celebration of Every Child</h3>
+            <p class="type-body">
+              ImaginUrian Guild joined the 34th National Children's Month Celebration at Almont Inland Resort—bringing art, books, games, and cosplay in partnership with Butuan CSWD.
+            </p>
+            <p class="type-caption update-source">Shared from ImaginUrian Guild</p>
+          </article>
+
+          <article class="update-card" data-update-category="admissions">
+            <div class="update-meta">
+              <span class="update-badge badge-admissions">Admissions</span>
+              <time class="type-mono update-date" datetime="2026-12-04">Dec 4, 2026</time>
+            </div>
+            <h3 class="type-subheader">Gaming &amp; Art Career Showcase Reel</h3>
+            <p class="type-body">
+              &ldquo;Turn your passion for gaming and art into a high-paying, future-proof career!&rdquo; Highlighting CITEC's BSEMC tracks in Digital Animation and Game Development.
+            </p>
+            <p class="type-caption update-source">Official CITEC Promotional Feature</p>
+          </article>
+
+          <article class="update-card" data-update-category="admissions">
+            <div class="update-meta">
+              <span class="update-badge badge-admissions">Admissions</span>
+              <time class="type-mono update-date" datetime="2026-11-27">Nov 27, 2026</time>
+            </div>
+            <h3 class="type-subheader">2nd Semester A.Y. 2026&ndash;2027 Enrollment Advisory</h3>
+            <p class="type-body">
+              Enrollment for the Second Semester of Academic Year 2026&ndash;2027 was extended through December 5, 2026, welcoming incoming and returning Urians across all six CITEC programs.
+            </p>
+            <p class="type-caption update-source">Shared from FSUU Butuan City &amp; FSUU CITEC - LSG</p>
+          </article>
+
+          <article class="update-card" data-update-category="campus">
+            <div class="update-meta">
+              <span class="update-badge badge-campus">Campus &amp; Community</span>
+              <time class="type-mono update-date" datetime="2026-10-06">Oct 6, 2026</time>
+            </div>
+            <h3 class="type-subheader">CITEC Alumni Tracer Study</h3>
+            <p class="type-body">
+              An open call to CITEC and former CSP graduates to participate in the official CITEC Tracer Study, helping shape curriculum innovation and career readiness for future Urians.
+            </p>
+            <p class="type-caption update-source">CITEC Alumni Relations</p>
+          </article>
+
+          <article class="update-card" data-update-category="campus">
+            <div class="update-meta">
+              <span class="update-badge badge-campus">Campus &amp; Community</span>
+              <time class="type-mono update-date" datetime="2026-10-05">Oct 5, 2026</time>
+            </div>
+            <h3 class="type-subheader">Teachers' Day Tribute to CITEC Instructors</h3>
+            <p class="type-body">
+              Celebrating the mentors behind every lab session and capstone project with a special tribute reel from FSUU CITEC - LSG honoring our dedicated faculty.
+            </p>
+            <p class="type-caption update-source">Shared from FSUU CITEC - LSG</p>
+          </article>
+
+          <article class="update-card" data-update-category="campus">
+            <div class="update-meta">
+              <span class="update-badge badge-campus">Campus &amp; Community</span>
+              <time class="type-mono update-date" datetime="2026-09-13">Sep 13, 2026</time>
+            </div>
+            <h3 class="type-subheader">U-DAYS 2026 &mdash; 125th Foundation Anniversary</h3>
+            <p class="type-body">
+              CITEC joined the entire Father Saturnino Urios University community in celebrating U-DAYS 2026 and the university's historic 125th Foundation Anniversary.
+            </p>
+            <p class="type-caption update-source">Shared from FSUU Foundation Anniversary</p>
+          </article>
+
+          <article class="update-card" data-update-category="achievements">
+            <div class="update-meta">
+              <span class="update-badge badge-achievements">Achievements</span>
+              <time class="type-mono update-date" datetime="2026-08-17">Aug 17, 2026</time>
+            </div>
+            <h3 class="type-subheader">Hard Work Paid Off: CITEC Dean's Listers</h3>
+            <p class="type-body">
+              Recognizing the academic excellence and dedication of CITEC Dean's Listers—honoring late-night coding sessions, research rigor, and standout semester performance.
+            </p>
+            <p class="type-caption update-source">Academic Honors Recognition</p>
+          </article>
+
+          <article class="update-card" data-update-category="achievements">
+            <div class="update-meta">
+              <span class="update-badge badge-achievements">Achievements</span>
+              <time class="type-mono update-date" datetime="2026-07-22">Jul 22, 2026</time>
+            </div>
+            <h3 class="type-subheader">CITEC Pride: Young Creatives 10th Place &amp; Crossover 2026</h3>
+            <p class="type-body">
+              Celebrating CITEC students recognized among the Young Creatives 10th Place winners alongside highlights from the annual Crossover Ceremony 2026.
+            </p>
+            <p class="type-caption update-source">CITEC Pride &amp; FSUU CITEC - LSG</p>
+          </article>
+        </div>
+
+        <!-- Student Organizations Sub-band -->
+        <div class="orgs-panel" aria-labelledby="orgs-heading">
+          <div class="orgs-header">
+            <p class="type-eyebrow">Student Community</p>
+            <h3 id="orgs-heading" class="type-h2">Affiliated Student Organizations</h3>
+          </div>
+          <div class="orgs-grid">
+            <article class="org-card">
+              <div class="org-icon" aria-hidden="true">LSG</div>
+              <div>
+                <h4 class="type-subheader">FSUU CITEC &ndash; Local Student Government</h4>
+                <p class="type-body">
+                  The official student governing body of CITEC—spearheading enrollment campaigns, Crossover Ceremony, Teachers' Day tributes, and student representation.
+                </p>
+              </div>
+            </article>
+            <article class="org-card">
+              <div class="org-icon org-icon-gold" aria-hidden="true">IG</div>
+              <div>
+                <h4 class="type-subheader">ImaginUrian Guild</h4>
+                <p class="type-body">
+                  A vibrant student creative guild championing visual arts, literature, games, and cosplay—engaging both campus life and Butuan City community celebrations.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About & Contact Section -->
+    <section id="about" class="content-section surface-tinted" aria-labelledby="about-heading">
+      <div class="container about-grid">
+        <div class="about-story">
+          <p class="type-eyebrow">About the College</p>
+          <h2 id="about-heading" class="type-h1">From CSP (1994) to CITEC</h2>
+          <p class="type-body">
+            Rooted in the legacy of Father Saturnino Urios University's Computer Studies Program established in 1994, the <strong>College of Information Technology, Entertainment and Computing (CITEC)</strong> unites computing science, enterprise IT, data analytics, digital animation, game development, and library &amp; information science under one forward-looking college.
+          </p>
+          <p class="type-body">
+            Guided by the Urian motto <em>&ldquo;Luceat Lux Vestra!&rdquo;</em> (Let Your Light Shine!), CITEC prepares graduates to innovate ethically and lead in local, national, and global tech and creative industries.
+          </p>
+          <div class="hashtag-row" aria-label="Official college hashtags">
+            <span class="hashtag-pill type-mono">#CITEC</span>
+            <span class="hashtag-pill type-mono">#URIANS</span>
+            <span class="hashtag-pill type-mono">#TrailblazingFirefox</span>
+          </div>
+        </div>
+
+        <aside class="contact-card" aria-labelledby="contact-heading">
+          <h3 id="contact-heading" class="type-h2">Official Directory &amp; Contact</h3>
+          <p class="type-caption contact-note">
+            This portal is read-only. For admissions or academic inquiries, reach the CITEC office directly using the verified details below.
+          </p>
+
+          <dl class="contact-list">
+            <div class="contact-row">
+              <dt class="type-label">Campus Office</dt>
+              <dd class="type-body">
+                3rd Floor, College Building Main<br>
+                Father Saturnino Urios University<br>
+                Butuan City, Philippines, 8600
+              </dd>
+            </div>
+            <div class="contact-row">
+              <dt class="type-label">Email Address</dt>
+              <dd>
+                <a class="contact-link type-mono" href="mailto:csp@urios.edu.ph">csp@urios.edu.ph</a>
+              </dd>
+            </div>
+            <div class="contact-row">
+              <dt class="type-label">Telephone</dt>
+              <dd>
+                <a class="contact-link type-mono" href="tel:+63853421830">(085) 342-1830 loc. 4421</a>
+              </dd>
+            </div>
+            <div class="contact-row">
+              <dt class="type-label">Official Facebook Page</dt>
+              <dd>
+                <a class="contact-link" href="https://www.facebook.com/fsuucspofficial" target="_blank" rel="noopener noreferrer">
+                  facebook.com/fsuucspofficial
+                </a>
+              </dd>
+            </div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-inner">
+      <div>
+        <p class="type-label footer-brand">FSUU College of Information Technology, Entertainment &amp; Computing (CITEC)</p>
+        <p class="type-caption">
+          Father Saturnino Urios University &bull; Butuan City, Philippines &bull; Luceat Lux Vestra!
+        </p>
+      </div>
+      <p class="type-caption footer-meta">
+        Read-only reference site built from public information on
+        <a class="inline-link" href="https://www.facebook.com/fsuucspofficial" target="_blank" rel="noopener noreferrer">facebook.com/fsuucspofficial</a>.
+      </p>
+    </div>
+  </footer>
+
+  <!-- Mobile Bottom Tab Bar (Apple HIG + M3 Compact Navigation, hidden on >= 768px) -->
+  <nav class="mobile-tab-bar hig-glass hig-safe-footer" aria-label="Mobile section navigation">
+    <a class="tab-item" href="#overview" aria-current="page">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+        <path d="M12 3.2L3 10.5v9.8c0 .9.7 1.7 1.7 1.7h4.8v-6.5h5V22h4.8c.9 0 1.7-.7 1.7-1.7v-9.8L12 3.2z"/>
+      </svg>
+      <span>Overview</span>
+    </a>
+    <a class="tab-item" href="#programs">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+        <path d="M12 3L1 9l11 6 9-4.9V17h2V9L12 3zm-6.5 9.6v4.1c0 1.8 2.9 3.3 6.5 3.3s6.5-1.5 6.5-3.3v-4.1L12 16.2l-6.5-3.6z"/>
+      </svg>
+      <span>Programs</span>
+    </a>
+    <a class="tab-item" href="#updates">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+        <path d="M4 4h16a2 2 0 012 2v12a2 2 0 01-2 2H4a2 2 0 01-2-2V6a2 2 0 012-2zm2 4v2h12V8H6zm0 4v2h8v-2H6zm0 4v2h10v-2H6z"/>
+      </svg>
+      <span>Updates</span>
+    </a>
+    <a class="tab-item" href="#about">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+        <path d="M12 2a10 10 0 1010 10A10 10 0 0012 2zm1 15h-2v-6h2zm0-8h-2V7h2z"/>
+      </svg>
+      <span>About</span>
+    </a>
+  </nav>
+
+  <!-- Native Accessible Program Details Dialog (Read-Only) -->
+  <dialog id="program-dialog" class="hig-dialog mobile-scroll-surface" aria-labelledby="dialog-title" aria-describedby="dialog-overview">
+    <div class="dialog-header">
+      <div>
+        <span id="dialog-code" class="degree-code type-mono">BSCS</span>
+        <h2 id="dialog-title" class="type-h2 dialog-heading">Program Title</h2>
+      </div>
+      <button type="button" class="dialog-close-btn" id="dialog-close-btn" aria-label="Close program details">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true" focusable="false">
+          <path d="M18 6L6 18M6 6l12 12"/>
+        </svg>
+      </button>
+    </div>
+
+    <div class="dialog-body">
+      <p id="dialog-overview" class="type-body"></p>
+
+      <div class="dialog-block">
+        <h3 class="type-label dialog-subheading">Why Study This Program</h3>
+        <p id="dialog-highlights" class="type-body"></p>
+      </div>
+
+      <div class="dialog-block">
+        <h3 class="type-label dialog-subheading">Future Career Paths</h3>
+        <ul id="dialog-careers" class="dialog-career-list"></ul>
+      </div>
+    </div>
+
+    <div class="dialog-footer">
+      <button type="button" class="btn btn-bordered" id="dialog-done-btn">Close Details</button>
+      <a class="btn btn-primary" href="https://www.facebook.com/fsuucspofficial" target="_blank" rel="noopener noreferrer">
+        Inquire via Official Page
+      </a>
+    </div>
+  </dialog>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
